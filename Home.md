@@ -1,2 +1,1 @@
-Welcome to the webhooktest wiki!
-testing webhook
+Finally it worked
